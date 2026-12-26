@@ -60,11 +60,12 @@ Prepare in this order. Each line is independently useful, so stopping early stil
 
 ## Station 1.3: Connectors reading LinkedIn, WhatsApp and mail
 
-**What runs:** Claude reading the channels where the work actually arrives, through connectors ([MCP servers](https://code.claude.com/docs/en/mcp), retrieved 26 December 2026). LinkedIn, WhatsApp and mail each need their own connector, built by the provider or a third party. It is not a built-in feature of Claude Code.
+**What was planned:** Claude reading the channels where the work actually arrives, through one connector per channel. This plan does not name the connectors, so it is no evidence that a specific one exists or works. What is documented: Claude Code connects to external tools through [MCP servers](https://code.claude.com/docs/en/mcp) (retrieved 26 December 2026).
 
 **Data:** private conversations with named individuals. **Recording, not live.** See the privacy checklist.
 
 **Prep (45 min):**
+- Write down the connector used for each channel, with a link to its documentation and terms. No connector, no station
 - Stage a conversation between two accounts you control, or with one contact who agrees in writing
 - Record the single thread only. No inbox list, no sidebar, no notification area
 - Keep it under 90 seconds
