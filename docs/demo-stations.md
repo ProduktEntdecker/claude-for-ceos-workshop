@@ -60,7 +60,7 @@ Prepare in this order. Each line is independently useful, so stopping early stil
 
 ## Station 1.3: Connectors reading LinkedIn, WhatsApp and mail
 
-**What runs:** Claude reading the channels where the work actually arrives.
+**What runs:** Claude reading the channels where the work actually arrives, through connectors ([MCP servers](https://code.claude.com/docs/en/mcp), retrieved 26 December 2026). LinkedIn, WhatsApp and mail each need their own connector, built by the provider or a third party. It is not a built-in feature of Claude Code.
 
 **Data:** private conversations with named individuals. **Recording, not live.** See the privacy checklist.
 

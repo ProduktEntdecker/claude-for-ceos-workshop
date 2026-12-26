@@ -47,13 +47,15 @@ That sentence is not an apology. For a room of company owners weighing exactly t
 
 ## What to say in the hands-on block
 
-Before 3.2, one sentence:
+Before 3.2, say this:
 
-> "At home you will point this at your own files. Anything you put in a folder is something you are choosing to share with a model. Start with something you would be comfortable emailing to a colleague, not the payroll file."
+> "At home you will point this at your own files. A file stays on your computer until Claude opens it, and then its content is sent to the model. So treat every file in the folder as one you may be sharing. Start with something you would be comfortable emailing to a colleague, not the payroll file."
+
+Source: [Claude Code data usage](https://code.claude.com/docs/en/data-usage), retrieved 26 December 2026.
 
 ## Before the session
 
-- [ ] Every station above marked Ready or carrying a prepared screencast
+- [ ] Every station above marked Ready, carrying a prepared screencast, or deliberately cut (2.2 and 2.3 are first to go)
 - [ ] Notifications off at system level: Slack, Mail, WhatsApp, Signal, calendar alerts
 - [ ] Separate demo browser profile, no personal bookmarks bar, no autofill
 - [ ] Terminal scrollback cleared. A scroll-up during Q&A shows the last session
