@@ -13,6 +13,7 @@ The idea: Claude as a thinking partner for leaders, not only an assistant.
 - [`demos/02-chief-of-staff/`](demos/02-chief-of-staff/): chief of staff with trust levels.
 - [`demos/03-advisory-board/prompt.md`](demos/03-advisory-board/prompt.md): your advisory board, plus a personal coach variant.
 - [`demos/fallback/`](demos/fallback/): prepared results of demos 1 and 2, in case the network or a login fails.
+- [`docs/`](docs/): planning documents of an earlier version of the session (run sheet, stations, privacy checklist, handout). They do not match the demos above.
 
 ## What is in each demo
 

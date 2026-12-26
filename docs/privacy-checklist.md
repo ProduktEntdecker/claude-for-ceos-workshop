@@ -1,5 +1,7 @@
 # Privacy checklist per demo station
 
+> **Planning document from 18 September 2026.** It describes an earlier plan for the session and does not match the demos in this repository. For those, start with the [README](../README.md).
+
 Every station in this workshop is shown to 20 people in a room, some of whom will photograph the screen. Several stations reach live customer data: names, deal values, invoice amounts, private messages.
 
 **The rule:** nothing identifying a real customer, contact or amount appears on the projector. Not for a second, not "just scrolling past". A recognisable name in a screenshot that ends up on LinkedIn is a data protection incident, and it is the kind that gets photographed precisely because the demo was good.
@@ -21,14 +23,14 @@ Default to the demo dataset. Fall back to a screencast rather than showing anyth
 | Block | Station | Data it touches | Treatment | Status |
 |---|---|---|---|---|
 | 0.1 | Morning briefing | Calendar, pipeline, open commitments, real names | Demo dataset | TODO |
-| 0.2 | Cockpit dashboard | Revenue, deals, customers | Demo dataset or anonymised view | TODO |
+| 0.2 | Cockpit dashboard | Revenue, deals, customers | Demo dataset | TODO |
 | 1.1 | Granola ingest into customer wiki | Meeting transcript, participant names, what was said | **Sotarena** example company from the talk repo | Ready |
 | 1.2 | Wiki answers a customer question | Same | **Sotarena** | Ready |
 | 1.3 | Connectors: LinkedIn, WhatsApp, mail | Private conversations with named individuals | **Screencast, staged with a consenting contact or between two own accounts** | TODO, highest risk |
 | 2.1 | Ads pipeline (`gtm-stack`) | Fictional brand config, generated images, Meta metrics | None needed, contains no customer data | Ready |
 | 2.2 | Attio to Linear to LexOffice chain | CRM records, project data, invoices | Demo dataset in each of the three, or screencast | TODO |
 | 2.3 | Quote and invoice from delivered work | Customer name, amounts, bank details | Demo dataset with a fictional customer | TODO |
-| 3.x | Hands-on | Participants' own data on their own machines | Not our exposure, but say it out loud | See below |
+| 3.x | Hands-on | Track A: invented inbox document. Track B: a company profile participants write themselves | None needed, but say the sentence below | See below |
 
 ## Station 1.3 in detail, the one that can go wrong
 
@@ -47,7 +49,7 @@ That sentence is not an apology. For a room of company owners weighing exactly t
 
 Before 3.2, one sentence:
 
-> "You are about to point this at your own files. Anything you put in a folder is something you are choosing to share with a model. Start with something you would be comfortable emailing to a colleague, not the payroll file."
+> "At home you will point this at your own files. Anything you put in a folder is something you are choosing to share with a model. Start with something you would be comfortable emailing to a colleague, not the payroll file."
 
 ## Before the session
 

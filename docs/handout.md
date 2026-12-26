@@ -3,6 +3,8 @@
 Claude Community House Barcelona, Monday 21 September 2026.
 Florian Steiner, Produktentdecker. Claude Community Ambassador, Munich.
 
+> **Planning document from 18 September 2026.** It describes an earlier plan for the session and does not match the demos in this repository. For those, start with the [README](../README.md).
+
 ---
 
 ## What you just saw
@@ -44,13 +46,15 @@ The starter repository from the 11:00 talk is a company wiki in plain markdown: 
 
 <https://github.com/ProduktEntdecker/enterprise-memory-starter>
 
-Three steps to try it on your own company:
+You need Claude Code installed and logged in. Then three steps:
 
-1. Clone it and open the folder with Claude Code
-2. Drop one of your own documents into `sources/inbox/`
-3. Run ingest, then run lint
+1. Clone it and start Claude Code in the folder
+2. Type `/wiki-ingest sources/inbox/S07-kornhagen-complaint.md`. The document is invented and already in the inbox
+3. Type `/wiki-lint`
 
-Twenty minutes. Use a document you would be comfortable emailing to a colleague, not the payroll file.
+Twenty minutes.
+
+**Before you use your own documents:** the repository is public and `sources/inbox/` is not ignored by git. Work in a private copy, and do not commit or push your files to a public repository. Start with a document you would be comfortable emailing to a colleague, not the payroll file.
 
 ### 3. Connect one thing
 
@@ -60,7 +64,8 @@ Not everything. One. The rule that works: connect the system where you already l
 
 ## What this costs, honestly
 
-- **Subscription:** one Claude plan per person who builds. Not per employee.
+- **Access:** only the people who build need it, not every employee. Claude Code works with a paid Claude plan (a monthly price per person or seat, with usage limits) or with a Console or cloud provider account (no seat price, billed by usage). The free plan does not include it. Sources: [setup](https://code.claude.com/docs/en/setup), [costs](https://code.claude.com/docs/en/costs), [pricing](https://claude.com/pricing), retrieved 26 December 2026.
+- **Extra usage:** on paid plans, work beyond the limits can cost extra if you switch usage credits on.
 - **Build time:** every block you saw took between an afternoon and three days. The wiki took the longest and pays back the most.
 - **Maintenance:** this is the number people forget. Budget a recurring hour a week. A system nobody maintains decays within weeks, and a decayed knowledge base is worse than none, because you still trust it.
 

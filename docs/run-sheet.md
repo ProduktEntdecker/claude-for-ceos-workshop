@@ -1,5 +1,7 @@
 # Run sheet: Claude Code for SME Owners and CEOs
 
+> **Planning document from 18 September 2026.** It describes an earlier plan for the session and does not match the demos in this repository. For those, start with the [README](../README.md).
+
 Claude Community House Barcelona, Bilbao 128, Room 4.
 Monday 21 September 2026, 13:00 to 15:00. 20 seats; claudebcn.com showed "last seats" on 18 September, so plan for a full room and for a few walk-ins at the door.
 
@@ -17,7 +19,7 @@ Claude Code runs on most laptops in the room. Block 3 is hands-on at their own k
 
 ## Relationship to the 11:00 talk
 
-The talk in the Auditorium ("Second Brain for Claude") explains the LLM wiki as a concept. This workshop shows the same idea in production at 13:10, with real project wikis fed by meeting transcripts. Attendees of both get theory and proof. Each session stands on its own: assume half the room was not upstairs.
+The talk in the Auditorium ("Second Brain for Claude") explains the LLM wiki as a concept. This workshop shows the same idea at work at 13:10, as a prepared demo on the fictional Sotarena company. Attendees of both get the concept and a worked example. Each session stands on its own: assume half the room was not upstairs.
 
 ## Blocks
 
@@ -43,7 +45,7 @@ The talk in the Auditorium ("Second Brain for Claude") explains the LLM wiki as 
 
 **Say:** "Nothing here was typed this morning. Every line comes from a system that was already running. The rest of the session is how those systems got there."
 
-**Data:** this block runs **only** on the prepared synthetic dataset. Do not open the live pipeline or calendar on stage. If the dataset is not ready by Sunday evening, show the recorded version instead; there is no live variant of this station.
+**Data:** this block runs **only** on the prepared synthetic dataset. A live run against that dataset is fine. Do not open the real pipeline or calendar on stage. **Fallback:** the recording of the synthetic run, also if the dataset is not ready by Sunday evening.
 
 ---
 
@@ -58,7 +60,7 @@ The talk in the Auditorium ("Second Brain for Claude") explains the LLM wiki as 
 | 1.3 | 7 min | Connectors read LinkedIn, WhatsApp and mail | The same assistant sees the channels where the work actually happens |
 | 1.4 | 5 min | Questions | |
 
-**Bridge to the talk:** "If you were upstairs at eleven, this is that folder with six months of use on it."
+**Bridge to the talk:** "If you were upstairs at eleven, this is the same folder, working on a different document."
 
 **Say at 1.3:** "This is the part people underestimate. Not that it can write a reply, but that it has read the thread before it does."
 
@@ -98,15 +100,15 @@ Structure borrowed from the Kassel workshop format: **Show, Do, Share**.
 | Step | Time | What |
 |---|---|---|
 | 3.1 Show | 5 min | One build, start to finish, on stage. Small enough to finish, real enough to matter |
-| 3.2 Do | 22 min | Everyone builds the same block for their own company. Two tracks, see below |
+| 3.2 Do | 22 min | Everyone builds one block. Two tracks, see below |
 | 3.3 Share | 8 min | Three participants show their result. Not a critique round, a proof round |
 
 ### Tracks
 
-- **Track A, with Claude Code:** clone the starter repo, drop in one of their own documents, run ingest and lint. They leave with a wiki that has their own company in it.
+- **Track A, with Claude Code:** clone the starter repo, ingest the invented document `S07-kornhagen-complaint.md`, run lint. They leave with a working wiki and the steps to repeat it at home in a private copy.
 - **Track B, without a working setup:** write the company profile that the whole system depends on, in any editor. Who we are, what we sell, who decides what, how we talk. This is the file that makes every later answer specific, and it needs no terminal.
 
-Both tracks produce a file they own. Nobody sits and watches.
+Both tracks end with files on their own machine. Nobody sits and watches.
 
 **Say before 3.2:** "Twenty-two minutes is short on purpose. The goal is not a finished system, it is that you have done the first step once, so the second one happens at home instead of never."
 

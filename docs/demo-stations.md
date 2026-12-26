@@ -1,5 +1,7 @@
 # Demo stations: preparation and fallbacks
 
+> **Planning document from 18 September 2026.** It describes an earlier plan for the session and does not match the demos in this repository. For those, start with the [README](../README.md).
+
 Companion to [run-sheet.md](run-sheet.md) and [privacy-checklist.md](privacy-checklist.md).
 
 Every station below has three things: what actually runs, what has to be prepared before Monday, and what happens on stage when it fails. **A station without a fallback does not go on stage.** Two hours in front of 20 people is not the moment to debug a connector.
@@ -25,14 +27,15 @@ Prepare in this order. Each line is independently useful, so stopping early stil
 
 **What runs:** the `morning-briefing` skill (Google Calendar, Linear issues, `ONE-THING.md`, North Star, last vault session) and the cockpit dashboard.
 
-**Data:** calendar entries and Linear issues carry real customer names. Treatment required.
+**Data:** real calendar entries and Linear issues carry customer names, so this station runs on synthetic data only.
 
 **Prep (40 min):**
-- Record the briefing output once, then replace customer names with the Sotarena cast (the talk already establishes them, which ties the two sessions together)
-- Or: run it live against a demo Linear team and a throwaway calendar
-- Cockpit: check whether it reads live data or a fixture. If live, screenshot and redact
+- Build a fully synthetic dataset with the Sotarena cast: a demo Linear team and an empty calendar filled with invented entries. Do not start from a real briefing and swap the names: contacts, amounts, URLs, IDs and dates would remain
+- Run the briefing live against that dataset only
+- Cockpit: point it at the same dataset. If it cannot read a fixture, leave it out
+- Record one run on the synthetic dataset, and check every field and every screen edge before using the recording
 
-**Fallback:** a static screenshot on the slide. This block is scene-setting, not proof, so a still image loses almost nothing.
+**Fallback:** the recording of the synthetic run. It needs no network. This block is scene-setting, not proof, so a recording loses almost nothing.
 
 **Watch for:** Linear MCP calls must run sequentially. Parallel calls return 502, which on stage looks like the whole thing is broken.
 
