@@ -45,7 +45,7 @@ The talk in the Auditorium ("Second Brain for Claude") explains the LLM wiki as 
 
 **Say:** "Nothing here was typed this morning. Every line comes from a system that was already running. The rest of the session is how those systems got there."
 
-**Data:** this block runs **only** on the prepared synthetic dataset. A live run against that dataset is fine. Do not open the real pipeline or calendar on stage. **Fallback:** the recording of the synthetic run, also if the dataset is not ready by Sunday evening.
+**Data:** this block runs **only** on the prepared synthetic dataset. A live run against that dataset is fine. Do not open the real pipeline or calendar on stage. **Fallback:** the recording of the synthetic run. If the dataset is not ready by Sunday evening, there is no recording either: cut the demo, describe the briefing in two sentences and start Block 1 early.
 
 ---
 
@@ -57,7 +57,7 @@ The talk in the Auditorium ("Second Brain for Claude") explains the LLM wiki as 
 |---|---|---|---|
 | 1.1 | 5 min | Granola meeting transcript, ingested into a per-customer LLM wiki | One call becomes linked, cited pages: who was there, what was decided, what is open |
 | 1.2 | 8 min | The wiki answers a question about that customer | The path: root map, index, pages. No search index |
-| 1.3 | 7 min | Connectors read LinkedIn, WhatsApp and mail | The same assistant sees the channels where the work actually happens |
+| 1.3 | 7 min | Staged recording only: messages from LinkedIn, WhatsApp and mail in one place | The idea of one assistant that knows the channels where the work arrives. No live connector is shown |
 | 1.4 | 5 min | Questions | |
 
 **Bridge to the talk:** "If you were upstairs at eleven, this is the same folder, working on a different document."
@@ -106,7 +106,7 @@ Structure borrowed from the Kassel workshop format: **Show, Do, Share**.
 ### Tracks
 
 - **Track A, with Claude Code:** clone the starter repo, ingest the invented document `S07-kornhagen-complaint.md`, run lint. They leave with a working wiki and the steps to repeat it at home in a private copy.
-- **Track B, without a working setup:** write the company profile that the whole system depends on, in any editor. Who we are, what we sell, who decides what, how we talk. This is the file that makes every later answer specific, and it needs no terminal.
+- **Track B, without a working setup:** write the company profile that the whole system depends on, in any editor. Who we are, what we sell, who decides what, how we talk. Roles instead of names, no customers, no amounts, because results are shared in 3.3. Anyone who prefers can describe an invented company. This is the file that makes every later answer specific, and it needs no terminal.
 
 Both tracks end with files on their own machine. Nobody sits and watches.
 

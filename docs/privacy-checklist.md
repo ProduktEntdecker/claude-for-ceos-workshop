@@ -30,7 +30,7 @@ Default to the demo dataset. Fall back to a screencast rather than showing anyth
 | 2.1 | Ads pipeline (`gtm-stack`) | Fictional brand config, generated images, Meta metrics | None needed, contains no customer data | Ready |
 | 2.2 | Attio to Linear to LexOffice chain | CRM records, project data, invoices | Demo dataset in each of the three, or screencast | TODO |
 | 2.3 | Quote and invoice from delivered work | Customer name, amounts, bank details | Demo dataset with a fictional customer | TODO |
-| 3.x | Hands-on | Track A: invented inbox document. Track B: a company profile participants write themselves | None needed, but say the sentence below | See below |
+| 3.x | Hands-on | Track A: invented inbox document. Track B: a company profile participants write themselves | Track A: none needed. Track B: roles instead of names, no customers, no amounts, or an invented company. Say the sentence below | See below |
 
 ## Station 1.3 in detail, the one that can go wrong
 

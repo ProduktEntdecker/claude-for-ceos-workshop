@@ -35,7 +35,7 @@ Prepare in this order. Each line is independently useful, so stopping early stil
 - Cockpit: point it at the same dataset. If it cannot read a fixture, leave it out
 - Record one run on the synthetic dataset, and check every field and every screen edge before using the recording
 
-**Fallback:** the recording of the synthetic run. It needs no network. This block is scene-setting, not proof, so a recording loses almost nothing.
+**Fallback:** the recording of the synthetic run. It needs no network. This block is scene-setting, not proof, so a recording loses almost nothing. If the dataset is not ready by Sunday evening, there is no recording either: cut the demo, describe the morning briefing in two sentences and start Block 1 early.
 
 **Watch for:** Linear MCP calls must run sequentially. Parallel calls return 502, which on stage looks like the whole thing is broken.
 
@@ -70,7 +70,7 @@ Prepare in this order. Each line is independently useful, so stopping early stil
 - Record the single thread only. No inbox list, no sidebar, no notification area
 - Keep it under 90 seconds
 
-**Fallback:** the recording is the fallback. There is no live version of this station.
+**Fallback:** if the recording does not play, or was never made, cut the station. Describe the idea in one minute without opening any inbox, and give the time to the questions in 1.4. There is no live version of this station.
 
 **Say on stage:** "This is recorded, and both sides agreed to it. I am not opening my actual inbox in front of you, and in a session about giving an AI access to everything, that is worth saying out loud."
 
