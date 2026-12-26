@@ -41,6 +41,7 @@ demos/02-chief-of-staff/           demo 2: notes/ (3 meetings), TRUST-LEVELS.md,
                                    claude-ai-version.md, claude-ai-pack.md (generated)
 demos/03-advisory-board/prompt.md  demo 3: advisory board and personal coach prompts for claude.ai
 demos/fallback/                    prepared outputs of demos 1 and 2
+docs/                              planning documents of an earlier session plan, not used by the demos
 scripts/build-claude-ai-pack.sh    builds the claude-ai-pack.md files from the demo data
 scripts/hooks/                     pre-commit secret scan
 ```
