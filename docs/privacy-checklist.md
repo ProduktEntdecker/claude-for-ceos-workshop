@@ -49,7 +49,7 @@ That sentence is not an apology. For a room of company owners weighing exactly t
 
 Before 3.2, say this:
 
-> "At home you will point this at your own files. A file stays on your computer until Claude opens it, and then its content is sent to the model. So treat every file in the folder as one you may be sharing. Start with something you would be comfortable emailing to a colleague, not the payroll file."
+> "At home you will point this at your own files. When Claude Code runs on your own computer, a file stays there until Claude opens it, and then its content is sent to the model. In a cloud session, the whole repository is copied to a remote machine at the start. So treat every file in the folder as one you may be sharing. Start with something you would be comfortable emailing to a colleague, not the payroll file."
 
 Source: [Claude Code data usage](https://code.claude.com/docs/en/data-usage), retrieved 26 December 2026.
 

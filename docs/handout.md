@@ -36,7 +36,7 @@ Before any tooling: one markdown file that answers what a new colleague would as
 - How we talk: the words we use, the words we avoid
 - What "good" looks like for our work
 
-Save it as `CLAUDE.md` in the folder where you work. Start Claude Code in that folder: it loads the file when the session starts ([how memory files load](https://code.claude.com/docs/en/memory), retrieved 26 December 2026). Sessions started elsewhere do not see it. This is the single highest-return file in the whole setup, and you can write it in any text editor.
+Save it as `CLAUDE.md` in the folder where you work. Start Claude Code in that folder or in one of its subfolders: it loads the file when the session starts ([how memory files load](https://code.claude.com/docs/en/memory), retrieved 26 December 2026). A session in an unrelated folder does not load it. This is the single highest-return file in the whole setup, and you can write it in any text editor.
 
 **Test it:** ask Claude to draft something typical for your business, once with the file and once without. The difference is the point.
 
@@ -84,7 +84,7 @@ Said plainly, because you have heard the optimistic version already:
 
 ## Data, before you point this at your company
 
-A file in a folder stays on your computer until Claude opens it. From then on its content is sent to the model ([data usage](https://code.claude.com/docs/en/data-usage), retrieved 26 December 2026). So treat every file in the folder as one you may be sharing. Three practical rules:
+When Claude Code runs on your own computer, a file stays there until Claude opens it. From then on its content is sent to the model. In a cloud session, the whole repository is copied to a remote machine at the start, opened or not ([data usage](https://code.claude.com/docs/en/data-usage), retrieved 26 December 2026). So treat every file in the folder as one you may be sharing. Three practical rules:
 
 1. Start with material you would send to a colleague without thinking about it.
 2. Keep customer data out of any repository that could ever become public. A pre-commit check that scans for names, IBANs and keys costs an hour to set up.
